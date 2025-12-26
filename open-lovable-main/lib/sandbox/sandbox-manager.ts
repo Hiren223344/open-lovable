@@ -165,7 +165,7 @@ export const sandboxManager = new SandboxManager();
 
 // Also maintain backward compatibility with global state
 declare global {
-  var sandboxManager: SandboxManager;
+  let sandboxManager: SandboxManager;
 }
 
 // Ensure the global reference points to our singleton
